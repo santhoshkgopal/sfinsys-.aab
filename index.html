@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Install App</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #f4f6f8;
+    }
+    .card {
+      text-align: center;
+      background: #ffffff;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      max-width: 360px;
+    }
+    .install-btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.85rem 1.75rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #ffffff;
+      background: #1a73e8;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .install-btn:hover {
+      background: #1557b0;
+    }
+    .note {
+      margin-top: 1rem;
+      font-size: 0.85rem;
+      color: #5f6368;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>My Android App</h1>
+    <p>Tap below to download the installer and follow your device prompts.</p>
+    <a class="install-btn" href="/downloads/app-release.apk" download>Install App</a>
+    <p class="note">Android will ask for confirmation before installing apps from your browser.</p>
+  </div>
+</body>
+</html>
